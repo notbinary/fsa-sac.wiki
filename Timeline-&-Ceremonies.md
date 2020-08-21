@@ -1,25 +1,10 @@
 # Timeline
 ## Start
-DD MM YYYY
+28 01 2020
 ## Duration
-X weeks
+4 weeks (for the Discovery period)
 ## End
-DD MM YYYY
-## Sprint cycles
+04 04 2020
+0 Sprint cycles
 Weekly / Fortnightly
 
-# Ceremonies
-## Daily stand-up
-Weekdays, HH:MM - HH:MM
-
-@ ...
-
-## Show & tell
-Thursday, HH:MM - HH:MM
-
-@ ...
-
-## Retrospective & sprint planning
-Thursday, HH:MM - HH:MM 
-
-@ ...
