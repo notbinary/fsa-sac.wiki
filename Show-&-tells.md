@@ -1,4 +1,1 @@
-## Sprint 1 (dd/mm/yy - dd/mm/yy)
-[Slides]()
-
-[Video]()
+## Show and tells are covered by Deeson as delivery partner of the websites. The majority of these have been recorded to be used as guidance videos. 
