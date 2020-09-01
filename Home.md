@@ -18,9 +18,9 @@ The existing SAC websites are poorly branded, outdated, difficult to navigate an
 
 ## Policy & legislation
 
-[Insert a brief overview of the policy & legislation that governs the service]
+The SAC's are independent of the FSA and as such the sites need to reflect this. The individual SAC's have their own Terms of Reference. These are available on the current sites and will be available on their new sites. The sites do not need to follow gov.uk styling although where applicable components built for the FSA site will be re-used. The fact that they are independent is key in ascertaining public trust in their decision making process.
 
-[Read more...](Legislation-overview)
+(Legislation-overview)
 
 ## Users
 
@@ -43,28 +43,28 @@ SAC Members
 Rarely visit the sites as meeting agendas and papers are emailed to them. Members have profiles and bios which need to be updated by the website admin. Members also complete a register of interest which is normally only updated after the annual meeting. This is held within the pdf meeting notes. 
 
 
-[Read more...](User-personas-&-segments)
+(User-personas-&-segments)
 
 ## Operations
 
-[Insert a brief overview of how the service operates]
+Each SAC has it's own Secretariat which manage the microsites. This has led to differences in each of the sites, which although look similar are quite different in structure and content. There is not a huge amount to say on Operations. Meetings are held quarterly, agenda and papers are published to the website. After the meeting minutes and decisions are published to the sites. As this is quarterly and as training has been limited these quite simple tasks can take many hours. it is a task that the secretariats almost have to relearn every time. Otherwise it is adding news items, keeping member details up to date and adding annual board meeting reports. It is quite a basic process that takes too long and has become too difficult to have a central pool of staff that can manage all sites due to their differences. This has led to having a few single points of failure that needs to be addressed. 
 
-[Read more...](Volumes-&-metrics)
+(Volumes-&-metrics)
 
 ## Technology
 
 For the purposes of this project, the SAC's used Drupal. This project will upgrade them to Drupal 8, whilst redesigning their sites. 
 
-[Read more...](Technology-overview)
+(Technology-overview)
 
 ## Data
 
 For the purposes of this project we are only looking at data held on the current microsites. Whilst information on these sites is limited there each contain multiple pdf's in some cases going back into the 1990's. The sites are used as a document repository. 
 
-[Read more...](Data-assets)
+(Data-assets)
 
 ## Recommendations
 
 The next step, already commissioned, is for Deeson to implement Drupal 8 with new branding and a more consistent layout and feel of the individual SAC's. The branding will be modernised and the sites made to look more professional with much improved search functionality as this is by far the most common usage. 
 
-[Read more...](Recommendations)
+(Recommendations)
