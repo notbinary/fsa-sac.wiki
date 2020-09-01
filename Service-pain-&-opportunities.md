@@ -1,7 +1,7 @@
 ## Pain
 
-- Bullet
+Please see FSA feedback document.
 
 ## Opportunities 
 
-- Bullet
+Please see FSA feedback document
